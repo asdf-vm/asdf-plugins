@@ -404,6 +404,7 @@ The `asdf` core provides a [security policy](https://github.com/asdf-vm/asdf/sec
 | Inlets                         | [nlamirault/asdf-inlets](https://github.com/nlamirault/asdf-inlets)                                               |
 | Io                             | [mracos/asdf-io](https://github.com/mracos/asdf-io)                                                               |
 | Istioctl                       | [virtualstaticvoid/asdf-istioctl](https://github.com/virtualstaticvoid/asdf-istioctl)                             |
+| iyi                            | [sdogruyol/asdf-iyi](https://github.com/sdogruyol/asdf-iyi)                                                       |
 | Janet                          | [Jakski/asdf-janet](https://github.com/Jakski/asdf-janet)                                                         |
 | Java                           | [halcyon/asdf-java](https://github.com/halcyon/asdf-java)                                                         |
 | jbang                          | [jbangdev/jbang-asdf](https://github.com/jbangdev/jbang-asdf)                                                     |
