@@ -715,6 +715,7 @@ The `asdf` core provides a [security policy](https://github.com/asdf-vm/asdf/sec
 | SML/NJ                         | [samontea/asdf-smlnj](https://github.com/samontea/asdf-smlnj)                                                     |
 | Snyk                           | [nirfuchs/asdf-snyk](https://github.com/nirfuchs/asdf-snyk)                                                       |
 | soft-serve                     | [chessmango/asdf-soft-serve](https://github.com/chessmango/asdf-soft-serve)                                       |
+| SocialMediaScraper MCP         | [shisan12323/asdf-socialmediascraper-mcp](https://github.com/shisan12323/asdf-socialmediascraper-mcp)             |
 | Solidity                       | [diegodorado/asdf-solidity](https://github.com/diegodorado/asdf-solidity)                                         |
 | Sonobuoy                       | [Nick-Triller/asdf-sonobuoy](https://github.com/Nick-Triller/asdf-sonobuoy)                                       |
 | Sops                           | [feniix/asdf-sops](https://github.com/feniix/asdf-sops)                                                           |
