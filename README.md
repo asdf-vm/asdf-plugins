@@ -299,6 +299,7 @@ The `asdf` core provides a [security policy](https://github.com/asdf-vm/asdf/sec
 | fzf                            | [kompiro/asdf-fzf](https://github.com/kompiro/asdf-fzf)                                                           |
 | gallery-dl                     | [iul1an/asdf-gallery-dl](https://github.com/iul1an/asdf-gallery-dl)                                               |
 | gam                            | [offbyone/asdf-gam](https://github.com/offbyone/asdf-gam)                                                         |
+| Gambit                         | [joeljuca/asdf-gambit](https://github.com/joeljuca/asdf-gambit)                                                   |
 | garden-cli                     | [rynkowsg/asdf-garden-cli](https://github.com/rynkowsg/asdf-garden-cli)                                           |
 | gator                          | [MxNxPx/asdf-gator](https://github.com/MxNxPx/asdf-gator)                                                         |
 | Gauche                         | [sakuro/asdf-gauche](https://github.com/sakuro/asdf-gauche)                                                       |
