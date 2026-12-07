@@ -553,6 +553,7 @@ The `asdf` core provides a [security policy](https://github.com/asdf-vm/asdf/sec
 | MongoDB                        | [sylph01/asdf-mongodb](https://github.com/sylph01/asdf-mongodb)                                                   |
 | mongosh                        | [itspngu/asdf-mongosh](https://github.com/itspngu/asdf-mongosh)                                                   |
 | mongo-tools                    | [itspngu/asdf-mongo-tools](https://github.com/itspngu/asdf-mongo-tools)                                           |
+| Moxy                           | [moxylang/moxy](https://github.com/moxylang/moxy)                                                                 |
 | mutanus                        | [SoriUR/asdf-mutanus](https://github.com/SoriUR/asdf-mutanus)                                                     |
 | mvnd                           | [joschi/asdf-mvnd](https://github.com/joschi/asdf-mvnd)                                                           |
 | MySQL                          | [iroddis/asdf-mysql](https://github.com/iroddis/asdf-mysql)                                                       |
