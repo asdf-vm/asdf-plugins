@@ -710,6 +710,7 @@ The `asdf` core provides a [security policy](https://github.com/asdf-vm/asdf/sec
 | Sinker                         | [elementalvoid/asdf-sinker](https://github.com/elementalvoid/asdf-sinker)                                         |
 | Skaffold                       | [nklmilojevic/asdf-skaffold](https://github.com/nklmilojevic/asdf-skaffold)                                       |
 | skate                          | [chessmango/asdf-skate](https://github.com/chessmango/asdf-skate)                                                 |
+| Soloknuckle                    | [z99wE/asdf-soloknuckle](https://github.com/z99wE/asdf-soloknuckle)                                               |
 | Sloth                          | [slok/asdf-sloth](https://github.com/slok/asdf-sloth)                                                             |
 | smithy                         | [aws/asdf-smithy](https://github.com/aws/asdf-smithy)                                                             |
 | SML/NJ                         | [samontea/asdf-smlnj](https://github.com/samontea/asdf-smlnj)                                                     |
