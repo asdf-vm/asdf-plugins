@@ -498,6 +498,7 @@ The `asdf` core provides a [security policy](https://github.com/asdf-vm/asdf/sec
 | launchpad                      | [surskitt/asdf-launchpad](https://github.com/surskitt/asdf-launchpad)                                             |
 | lazygit                        | [nklmilojevic/asdf-lazygit](https://github.com/nklmilojevic/asdf-lazygit)                                         |
 | Lean                           | [asdf-community/asdf-lean](https://github.com/asdf-community/asdf-lean)                                           |
+| Lean 4                         | [nimeetshah0/asdf-lean4](https://github.com/nimeetshah0/asdf-lean4)                                               |
 | Lefthook                       | [jtzero/asdf-lefthook](https://github.com/jtzero/asdf-lefthook)                                                   |
 | Leiningen                      | [miorimmax/asdf-lein](https://github.com/miorimmax/asdf-lein)                                                     |
 | Levant                         | [asdf-community/asdf-hashicorp](https://github.com/asdf-community/asdf-hashicorp)                                 |
