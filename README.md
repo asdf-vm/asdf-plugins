@@ -617,6 +617,7 @@ The `asdf` core provides a [security policy](https://github.com/asdf-vm/asdf/sec
 | pkl                            | [mise-plugins/asdf-pkl](https://github.com/mise-plugins/asdf-pkl)                                                 |
 | PlantScale CLI                 | [kota65535/asdf-planetscale-cli](https://github.com/kota65535/asdf-planetscale-cli)                               |
 | Please                         | [asdf-community/asdf-please](https://github.com/asdf-community/asdf-please)                                       |
+| Plumlang                       | [plumlang/asdf-plumlang](https://github.com/plumlang/asdf-plumlang)                                               |
 | Pluto                          | [FairwindsOps/asdf-pluto](https://github.com/FairwindsOps/asdf-pluto)                                             |
 | pnpm                           | [jonathanmorley/asdf-pnpm](https://github.com/jonathanmorley/asdf-pnpm)                                           |
 | Poetry                         | [asdf-community/asdf-poetry](https://github.com/asdf-community/asdf-poetry)                                       |
