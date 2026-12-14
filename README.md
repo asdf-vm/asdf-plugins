@@ -801,6 +801,7 @@ The `asdf` core provides a [security policy](https://github.com/asdf-vm/asdf/sec
 | tfswitch                       | [iul1an/asdf-tfswitch](https://github.com/iul1an/asdf-tfswitch)                                                   |
 | tfupdate                       | [yuokada/asdf-tfupdate](https://github.com/yuokada/asdf-tfupdate)                                                 |
 | Thrift                         | [alisaifee/asdf-thrift](https://github.com/alisaifee/asdf-thrift)                                                 |
+| throng                         | [tensorust-ai/asdf-throng](https://github.com/tensorust-ai/asdf-throng)                                           |
 | Tilt                           | [eaceaser/asdf-tilt](https://github.com/eaceaser/asdf-tilt)                                                       |
 | Timoni                         | [Smana/asdf-timoni](https://github.com/Smana/asdf-timoni)                                                         |
 | Tinytex                        | [Fbrisset/asdf-tinytex](https://github.com/Fbrisset/asdf-tinytex)                                                 |
