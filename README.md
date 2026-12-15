@@ -84,6 +84,7 @@ The `asdf` core provides a [security policy](https://github.com/asdf-vm/asdf/sec
 | atmos                          | [cloudposse/atmos](https://github.com/cloudposse/asdf-atmos)                                                      |
 | auth0-cli                      | [gunzy83/asdf-auth0-cli](https://github.com/gunzy83/asdf-auth0-cli)                                               |
 | auto-doc                       | [looztra/asdf-auto-doc](https://github.com/looztra/asdf-auto-doc)                                                 |
+| autotouch                      | [Autotouch-AI/asdf-autotouch](https://github.com/Autotouch-AI/asdf-autotouch)                                     |
 | avalanche                      | [embtools/asdf-avalanche](https://github.com/embtools/asdf-avalanche)                                             |
 | avalanchego                    | [embtools/asdf-avalanchego](https://github.com/embtools/asdf-avalanchego)                                         |
 | aws-amplify-cli                | [LozanoMatheus/asdf-aws-amplify-cli](https://github.com/LozanoMatheus/asdf-aws-amplify-cli)                       |
