@@ -134,6 +134,7 @@ The `asdf` core provides a [security policy](https://github.com/asdf-vm/asdf/sec
 | Bun                            | [cometkim/asdf-bun](https://github.com/cometkim/asdf-bun)                                                         |
 | Bundler                        | [jonathanmorley/asdf-bundler](https://github.com/jonathanmorley/asdf-bundler)                                     |
 | c3                             | [RobLoach/asdf-c3](https://github.com/RobLoach/asdf-c3)                                                           |
+| c3x                            | [carnei-ro/asdf-c3x](https://github.com/carnei-ro/asdf-c3x)                                                       |
 | Cabal                          | [sestrella/asdf-ghcup](https://github.com/sestrella/asdf-ghcup)                                                   |
 | Caddy                          | [salasrod/asdf-caddy](https://github.com/salasrod/asdf-caddy)                                                     |
 | cairo-coverage                 | [software-mansion/asdf-cairo-coverage](https://github.com/software-mansion/asdf-cairo-coverage)                   |
